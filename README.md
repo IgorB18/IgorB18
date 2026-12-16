@@ -51,7 +51,8 @@ Here are a few technologies I've picked up along the way.
 ### 🚧Project Highlight
 
 <p>
-- <a href="https://www.linkedin.com/feed/update/urn:li:activity:7065076138980560897?utm_source=share&utm_medium=member_desktop&rcm=ACoAAENCSVYBLq9GR8o0JrPvyQjzAWPJKKtq7L8">Capital One Bill Splitter</a> _A bill splitting app built using Flutter alongside a team of 7._
+- <a href="https://www.linkedin.com/feed/update/urn:li:activity:7065076138980560897?utm_source=share&utm_medium=member_desktop&rcm=ACoAAENCSVYBLq9GR8o0JrPvyQjzAWPJKKtq7L8">Capital One Bill Splitter</a>_A bill splitting app built using Flutter alongside a team of 7._
+- <a href="https://https://github.com/IgorB18/hybrid-cloud-soc-lab">Multi-Cloud Security Operations Lab</a>_A SOC Lab built using AWS, Azure, and Microsoft Sentinel._
 </p>
 
 ### 🌱What I'm Learning
@@ -64,4 +65,4 @@ Here are some things on my todo list:
 
 ---
 
-`Reach out to me on any of the social links above to talk about possible opportunities, collaborations and everything in between!`
+Feel free to reach out to me via Email or LinkedIn.
